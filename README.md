@@ -40,6 +40,7 @@ Product designer who ships. I take work from problem framing to the UI that goes
 | [**OCTO**](https://github.com/Demcruise/OCTO) | Investment & portfolio app consolidating fragmented data into one view |
 | [**Syntera_ERP**](https://github.com/Demcruise/Syntera_ERP) | ERP modules — dense data tables, forms & navigation that stay calm |
 | [**daemon-blockint-tech-landingpage**](https://github.com/Demcruise/daemon-blockint-tech-landingpage) | Company profile landing page |
+| [**daemonprotocol**](https://github.com/daemonprotocol) | AML / compliance dashboard (private repo) |
 
 <div align="center"><img src="./assets/divider.svg" width="100%" /></div>
 
